@@ -1,6 +1,6 @@
 # LLM QA & Deterministic Evaluation Harness
 
-Automated regression validators (`pytest`) built alongside a cross-model manual QA evaluation suite across **Claude (`Sonnet 5.5`)**, **Perplexity**, and **ChatGPT (`GPT-6 Luna`)**.
+Automated regression validators (`pytest`) built alongside a cross-model manual QA evaluation suite across **Claude (`Sonnet 5.5`)**and **Perplexity**.
 
 - **Full Manual QA Portfolio & Screenshots (Notion):** (https://rattle-bass-a57.notion.site/AI-Quality-Assurance-LLM-Evaluation-Portfolio-43814e0280db80338b1ecae8d04370c1?source=copy_link)]`
 
